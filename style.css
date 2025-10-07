@@ -1,0 +1,10 @@
+body {font-family: Arial, sans-serif; margin: 0; background: #f6f6f6;}
+header {display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: #0c1d36; color: #fff;}
+header .logo {height: 50px;}
+nav a {color: white; margin: 0 10px; text-decoration: none;}
+.banner {background: linear-gradient(90deg, #0c1d36, #123f68); color: white; text-align: center; padding: 100px 20px;}
+.whatsapp-btn {background: #25d366; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;}
+.cards {display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;}
+.card {background: white; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); width: 250px; padding: 20px;}
+footer {text-align: center; padding: 20px; background: #0c1d36; color: white;}
+.idiomas button {margin: 0 3px; background: transparent; border: none; font-size: 20px; cursor: pointer;}
